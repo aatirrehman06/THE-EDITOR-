@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Editor Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body {background:#0a0a0f; color:white;}
+    header {display:flex; justify-content:space-between; padding:20px 50px; position:fixed; width:100%; background:rgba(0,0,0,0.7); backdrop-filter:blur(10px);}    
+    header a {color:white; margin:0 10px; text-decoration:none;}.hero {height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background:linear-gradient(135deg,#0a0a0f,#1a1a2e);}    
+.hero h1 {font-size:3rem; background:linear-gradient(90deg,#00f0ff,#9f00ff); -webkit-background-clip:text; color:transparent;}
+.btn {margin-top:20px; padding:10px 20px; border:none; background:#00f0ff; color:black; cursor:pointer; border-radius:5px;}
+
+.section {padding:80px 50px;}
+
+.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+iframe {width:100%; height:200px;}
+
+.pricing {display:flex; gap:20px; flex-wrap:wrap;}
+.card {background:#111; padding:20px; border-radius:10px; flex:1;}
+
+form input, form textarea {width:100%; padding:10px; margin:10px 0; border:none; border-radius:5px;}
+
+footer {text-align:center; padding:20px; background:#111;}
+
+@media(max-width:600px){
+  header {padding:20px;}
+  .hero h1 {font-size:2rem;}
+}
+
+  </style>
+</head>
+<body><header>
+  <h2>EditorX</h2>
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section class="hero">
+  <h1>Cinematic Video Editing That Converts</h1>
+  <button class="btn">Hire Me</button>
+  <button class="btn">View Portfolio</button>
+</section><section id="portfolio" class="section">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+  </div>
+</section><section id="services" class="section">
+  <h2>Services</h2>
+  <div class="pricing">
+    <div class="card"><h3>Basic</h3><p>$50</p></div>
+    <div class="card"><h3>Pro</h3><p>$100</p></div>
+    <div class="card"><h3>Premium</h3><p>$200</p></div>
+  </div>
+</section><section id="about" class="section">
+  <h2>About Me</h2>
+  <p>Professional video editor skilled in Premiere Pro, After Effects, DaVinci Resolve.</p>
+</section><section id="contact" class="section">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section><footer>
+  <p>© 2026 EditorX</p>
+</footer></body>
+</html>
